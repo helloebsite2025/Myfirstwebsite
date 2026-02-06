@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice</title>
+    <!-- <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="checkout.css">
+    <link rel="stylesheet" href="cart.css"> -->
+    <link rel="stylesheet" href="final.css">
+</head>
+<body>
+   <header><h1>Export Hut </h1>
+    <nav>
+      <ul>
+        <li>Home</li>
+        <li>Shop</li>
+        <li>Cart</li>
+        <li>cart(<span id="cart-count">0</span>)</li>
+      </ul>        
+    </nav>
+    
+   </header>
+   <main>Products
+    <section class="products">
+        <div class="product-card">
+            <img width="195" src="Product 1.jpeg" alt="Product 1">
+            <h3>Product 1</h3>
+            <p>999</p>
+            <button>Add to Cart</button>
+            <div class="qty-controls">
+                <button class="decrease">-</button>
+                <span class="qty">0</span>
+                <button class="increase">+</button>
+            </div>
+
+        </div>
+        <div class="product-card">
+            <img width="195" src="Product 2.jpeg" alt="Product 1">
+            <h3>Product 2</h3>
+            <p>1499</p>
+            <button>Add to Cart</button>
+             <div class="qty-controls">
+                <button class="decrease">-</button>
+                <span class="qty">0</span>
+                <button class="increase">+</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <img width="195" src="Product 3.jpeg" alt="Product 1">
+            <h3>Product 3</h3>
+            <p>1999</p>
+            <button>Add to Cart</button>
+             <div class="qty-controls">
+                <button class="decrease">-</button>
+                <span class="qty">0</span>
+                <button class="increase">+</button>
+            </div>
+        </div>       
+
+    </section>
+    
+   </main>
+   <h2>Total Amount: Rs. <span id="total-price">0</span></h2>
+   <h2>My Cart</h2>
+   <div id="cart">
+    <p>Your Cart is empty</p>
+   </div>
+   <button id="placeOrderBtn">Proceed to Checkout</button>
+   <p id="orderMessage"></p>
+   <div id="checkout">
+    <h2>Checkout</h2>
+    <form id="checkoutForm">
+        <label for="name">Name:</label>
+        <input type="text" id="name" required><br><br>
+        <label for="phone">Phone:</label>
+        <input type="text" id="phone" required><br><br>
+        <label for="address">Address:</label><br>
+        <textarea id="address" rows="3" required></textarea><br><br>
+        <button type="submit">Place Order</button>
+    </form>
+    <p id="checkoutMessage"></p>
+   </div>
+   <footer>Copyright @ 2026</footer>
+   <script src="index.js"></script>
+</body>
+</html>
